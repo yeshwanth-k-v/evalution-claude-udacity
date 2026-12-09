@@ -1,0 +1,12 @@
+2026-12-09 04:22:28,302 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 04:22:33,872 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-09 04:22:33,873 INFO review_disagreement policy_id=POL-2025-001 fields=['coverage_limit', 'endorsements']
+{
+  "decisions_written": 1,
+  "auto_approve": 0,
+  "human_review": 1,
+  "spot_check": 0,
+  "escalations": 0,
+  "pattern_summary": {},
+  "output_path": "/tmp/perturbed-routing.json"
+}

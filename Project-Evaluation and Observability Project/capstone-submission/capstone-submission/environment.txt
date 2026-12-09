@@ -1,0 +1,10 @@
+Environment used for final verification
+Date: 2026-12-09T04:03:13+00:00
+Python: Python 3.13.0
+Operating system:
+Linux 52db30c58a83edac7a1fa5a0231d427e7e4f4e24-544dd86bdc-tnhfm 6.6.97+ #1 SMP Fri Aug 22 11:53:37 UTC 2025 x86_64 GNU/Linux
+
+Virtual environment setup used for each system:
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e ".[dev]"
